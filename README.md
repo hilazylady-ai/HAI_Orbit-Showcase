@@ -10,6 +10,16 @@ An independent AI engineering project exploring human-AI collaboration, intellig
 
 HAI Orbit explores how AI can be integrated into collaborative digital workspaces while giving users control over AI-generated changes, permissions, and resource consumption.
 
+## Product Demo
+
+See how HAI Orbit enables AI-assisted learning
+and human-AI collaboration through an
+interactive workspace.
+
+https://github.com/user-attachments/assets/3ab64c71-aac3-4d2a-867f-b2aaf14fccb1
+
+
+
 ## Core Features and Development Areas
 
 - AI-assisted editing and structured proposals
